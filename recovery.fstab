@@ -1,0 +1,4 @@
+# Auto-generated recovery.fstab
+/dev/block/bootdevice/by-name/boot  /boot  ext4  defaults
+/dev/block/bootdevice/by-name/system /system ext4 defaults
+/dev/block/bootdevice/by-name/vendor /vendor ext4 defaults
